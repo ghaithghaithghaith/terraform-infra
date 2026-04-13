@@ -1,0 +1,11 @@
+[
+  {
+    "service": "aws-glue",
+    "resource_name": "aws_glue_job.spark_etl",
+    "action": "replace_artifact",
+    "artifact": {
+      "type": "script",
+      "test": "s3://glue-scripts-<random_suffix>/jobs/spark_etl_test.py"
+    }
+  }
+]
